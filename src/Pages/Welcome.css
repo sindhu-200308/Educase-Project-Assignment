@@ -1,32 +1,23 @@
-
-
-
-.welcome-page{
-  display:flex;
-  flex-direction:column;
-  height:812px;
-}
-
-.welcome-spacer {
-  flex: 1;
-}
-
-.welcome-content {
-  padding: 24px 24px 32px;
+.welcome-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  background: #f7f7f7;
 }
 
 .welcome-title {
   font-size: 28px;
   font-weight: 700;
   color: #1d1d1f;
-  margin-bottom: 12px;
-  letter-spacing: -0.02em;
+  margin-bottom: 10px;
 }
 
 .welcome-text {
   font-size: 14px;
-  line-height: 1.5;
   color: #6b6b75;
+  line-height: 1.5;
   margin-bottom: 24px;
 }
 
@@ -34,25 +25,20 @@
   display: block;
   width: 100%;
   text-align: center;
+  text-decoration: none;
   padding: 14px 0;
   border-radius: 8px;
   font-size: 15px;
   font-weight: 600;
-  transition: opacity 0.15s ease;
-}
-
-.btn:active {
-  opacity: 0.85;
 }
 
 .btn-primary {
-  background: #7d3cf5;
-  color: #ffffff;
+  background: #6c25ff;
+  color: white;
   margin-bottom: 12px;
 }
 
 .btn-secondary {
-  background: #e8d9fc;
-  color: #6a3ec1;
+  background: #cebafb;
+  color: #1d1d1f;
 }
-

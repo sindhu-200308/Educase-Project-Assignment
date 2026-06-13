@@ -26,10 +26,10 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Welcome from "./pages/Welcome";
-import Login from "./pages/Login";
-import SignUp from "./pages/SignUp";
-import AccountSettings from "./pages/AccountSettings";
+import Welcome from "./Pages/Welcome";
+import Login from "./Pages/Login";
+import SignUp from "./Pages/SignUp";
+import AccountSettings from "./Pages/AccountSettings";
 
 import "./Layout.css";
 

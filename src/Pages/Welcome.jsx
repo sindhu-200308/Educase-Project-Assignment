@@ -8,7 +8,6 @@ function Welcome() {
 
       <p className="welcome-text">
         Lorem ipsum dolor sit amet,
-        <br />
         consectetur adipiscing elit,
       </p>
 
